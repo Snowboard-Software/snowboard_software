@@ -6,51 +6,53 @@ description: permissive or restrictive, however you like it
 
 ## Roles in Dot
 
-There are three roles that control what you can do in Dot:
+Choose a role under **Settings > Users**. Only admins can change roles.
 
-* **Admin** — Full access to settings, connections, users, billing, and model management.
-* **Modeler** — Can manage the data model, run evaluations, and view chat history for their groups. No access to settings, billing, or user management. Admins can adjust what a modeler can do (see [Modeler permissions](#modeler-permissions) below).
-* **User** — Can chat and ask questions only.
-
-Roles are managed by admins on the Settings > Users page. Hover over the info icon next to the Role column to see a summary of each role.
+* **Admin** manages workspace settings, people, connections and the data model.
+* **Modeler** manages the data model. Admins can adjust [modeler permissions](#modeler-permissions) for each workspace.
+* **User** can ask questions and use the apps shared with them.
 
 <figure><img src="../../.gitbook/assets/role-tooltip.png" alt=""><figcaption><p>Users page with role descriptions tooltip</p></figcaption></figure>
 
 ### Access Matrix
 
+These are the defaults for a new workspace.
+
 | Feature | Admin | Modeler | User |
 |---|:---:|:---:|:---:|
 | Chat | Yes | Yes | Yes |
-| History | Yes | Yes | — |
-| Model page | Yes | Yes | — |
-| Evaluation | Yes | Yes | — |
-| Settings | Yes | — | — |
-| Connections | Yes | — | — |
-| Billing | Yes | — | — |
-| User management | Yes | — | — |
-
-The Modeler row shows the defaults. That row isn't fixed, though. Admins can change what a modeler can do (see the next section). One thing worth calling out: a modeler's History only shows chats from people in groups they share, not everyone's chats, and admins can hide the History page from modelers entirely.
+| History | Yes | Yes | No |
+| Model page | Yes | Yes | No |
+| Evaluations | Yes | Yes | No |
+| Advanced Settings | Yes | No | No |
+| Connections | Yes | Syncs only | No |
+| Billing | Yes | No | No |
+| Users | Yes | Group membership only | No |
 
 ## Modeler Permissions
 
-The Modeler role is a starting point, not a fixed set of rules. Admins shape it under Settings, then Advanced Settings, then Modeler Permissions.
+Only admins can change these permissions. Switch to the workspace you want to change, then go to **Settings > Advanced Settings > Modeler Permissions**. The main workspace and each sub-workspace have separate settings.
 
-A few things are on by default, because modelers have always been able to do them. You can turn any of them off:
+**Can modelers create app folders?** Yes, when **Can manage all apps like an admin** is on. This gives modelers control over every app in that workspace. There is no separate permission for creating folders. It leaves table access rules and other workspaces unchanged.
 
-* See and edit the Skills tab
-* See the History page (limited to their own groups)
-* Chat without restrictions
+New workspaces start with all 12 permissions on. Workspaces created before August 13, 2026 kept the settings they had when the defaults changed. Some permissions added later also start off in existing workspaces. Check the switches in each workspace to see what applies there.
 
-Everything else is off by default. An admin can grant it when a modeler needs it:
+| Setting | What a modeler can do |
+|---|---|
+| Skills tab visible to modelers | Open the Skills tab. |
+| History page visible to modelers | Open History and its Adoption metrics. |
+| Unrestricted chat access for modelers | Open all user chats in the workspace. With this off, modelers can open their own chats and explicitly shared chats within their groups. |
+| Can create and run evaluations | Create evaluations and spend credits running them. |
+| Can trigger and schedule connection syncs | Open Connections to start a sync or set a schedule. |
+| Can manage access group membership | Add and remove workspace users, including themselves and admins, from access groups. |
+| Can test row-level security as a user | See a user's groups, attribute values and how many rows a table rule lets them see. |
+| Can merge changes to production | Merge an environment or accept chat changes into production. |
+| Can review Root's proposals | Review, merge or reject anyone's proposals. |
+| Can resolve data gaps | See, take ownership of and resolve anyone's data gaps. |
+| Can revert to a previous commit | Restore workspace documentation from Version History. |
+| Can manage all apps like an admin | Create, rename and move folders, set folder permissions, and edit, publish, archive, rename, move or delete any app. |
 
-* Trigger and schedule connection syncs
-* Assign workspace users to groups
-* Merge changes to production
-* Review Root's proposals, meaning see them and merge or reject them
-* Revert version history to an earlier commit
-* Manage all apps, like an admin
-
-This way the role stays tight by default, and you hand out exactly the extra access a person needs. These settings are per workspace, so a modeler can have different access in different workspaces.
+Unrestricted chat access also lets modelers review proposals and resolve data gaps. To remove either permission, turn off both unrestricted chat access and the corresponding switch.
 
 ## Data Access Control
 
@@ -72,7 +74,7 @@ To enable row level permissions, open a table on the Model page, go to the **Acc
 
 The where clause should contain the placeholder `${groupname}`, which is replaced by the user's first group name at query time. You can also use `${all_groupnames}` to match against all of a user's groups.
 
-**Examples:**
+**Examples**
 
 ```sql
 -- Filter by a single group
