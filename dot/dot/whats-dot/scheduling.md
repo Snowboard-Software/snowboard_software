@@ -52,8 +52,9 @@ An app can have several schedules, for example one for the leadership team on Mo
 
 Open the schedule modal on any scheduled message, or a tab on an app, to:
 - Edit frequency or recipients
-- View run history (past deliveries and costs)
 - Delete the schedule
+
+To see past deliveries and their costs, open **Schedules** in the sidebar and go to **Run history**. The sidebar shows **Schedules** once you have at least one.
 
 A dot on a tab marks unsaved changes. If you switch tabs with unsaved changes, Dot asks before it discards them. A paused tab says why. Click **Resume** to turn it back on. A schedule paused in git has to be resumed in git.
 
