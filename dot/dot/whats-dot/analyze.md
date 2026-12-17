@@ -31,7 +31,7 @@ One dial controls how much capability Dot uses for an answer: Economy for everyd
 
 Dot is grounded in your connected data, so it doesn't invent numbers — every answer is backed by a query you can inspect.
 
-* **Trace any number.** Each answer carries **Chart / Data / Query / Code** views and a **Source** pill. Click through to see the exact SQL and the rows it ran on.
+* **Trace any number.** Each chart has **Chart**, **Data**, **Query** and **Source** tabs. Open **Query** to see the exact SQL and **Data** to see the rows it returned.
 * **Cited claims.** Statements in a report link back to the data that supports them, so anyone can verify a finding instead of taking it on faith.
 * **A full investigation log.** For multi-step work, open **Full logs** to see every query and step Dot took to reach its conclusion.
 
@@ -52,7 +52,7 @@ You can also attach a file (like a CSV) to bring your own data into the analysis
 Every answer is a starting point, not a dead end:
 
 * **Share** a link with a colleague, or **schedule** it to run and deliver on a cadence.
-* **Download as a presentation** to drop findings straight into a deck.
+* **Ask for a deck** ("turn this into a PowerPoint") and Dot builds a .pptx file you can download.
 * **Turn it into an [App](apps/README.md)** — a living, interactive dashboard or report that stays connected to your data.
 
 ## How to get the best answers
@@ -68,14 +68,15 @@ So instead of _"How are sales?"_ ask _"What was Enterprise revenue by month for 
 
 ## Configuration (Admins)
 
-In **Settings → Advanced Settings → AI & Data Configuration**:
+In **Settings → Advanced → AI & data**:
 
-* **Default Energy Mode** — set the starting mode for the workspace, and optionally lock it so everyone uses the same depth.
+* **Default energy mode**: the mode everyone starts with. It is Balanced unless you change it.
+* **Let people choose their own energy mode**: on by default. Turn it off so everyone uses the default.
 * **Business questions only** — off by default. See below.
 
 On the Model page, under **Design**:
 
-* **Custom appendix** — append a disclaimer or contact details to every answer.
+* **Disclaimer**: show a note to everyone on the chat page.
 
 Deeper questions do more work, which uses more [Agent Compute Credits](agent-compute-credits.md). Admins can cap usage per user or group to keep spend predictable.
 

@@ -34,6 +34,6 @@ Your workspace may restrict mode selection or reserve a mode for certain groups.
 
 ## Workspace defaults
 
-Admins can choose the default mode, decide whether people may override it, and control who can use each mode under **Settings → Advanced Settings → AI & Data Configuration**.
+Admins can choose the default mode, decide whether people may override it, and control who can use each mode under **Settings → Advanced → AI & data**.
 
 Higher modes can do more work and may use more [Agent Compute Credits](agent-compute-credits.md).

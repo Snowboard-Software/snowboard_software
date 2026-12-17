@@ -4,7 +4,7 @@ description: Automate recurring reports
 
 # Scheduling
 
-Schedule Deep Analysis reports to be delivered automatically via Email, Slack, or Teams.
+Schedule an answer or an app to be delivered automatically by Email, Slack, or Teams.
 
 Unlike dashboard snapshots that show numbers, scheduled reports explain what changed and why—with trends, anomalies, and recommendations included.
 
@@ -18,9 +18,9 @@ Unlike dashboard snapshots that show numbers, scheduled reports explain what cha
 
 ### Creating a Schedule
 
-You can schedule a Deep Analysis response or an [app](apps/README.md). On an app, open the menu and pick **Schedule delivery...**.
+You can schedule any answer in chat or an [app](apps/README.md). On an app, click **Share** and pick **Schedule delivery...**.
 
-1. Run a Deep Analysis query
+1. Ask Dot a question
 2. Click the **Schedule** button on the response
 
 <figure><img src="../../.gitbook/assets/scheduling-button.png" alt=""><figcaption><p>Click Schedule to set up recurring delivery</p></figcaption></figure>
@@ -48,8 +48,9 @@ Latest numbers and Brief need queries that can run again. If a message can't be 
 
 Open the schedule modal on any scheduled message to:
 - Edit frequency or recipients
-- View run history (past deliveries and costs)
 - Delete the schedule
+
+To see past deliveries and their costs, open **Schedules** in the sidebar and go to **Run history**. The sidebar shows **Schedules** once you have at least one.
 
 ### Only Send When...
 
@@ -95,4 +96,4 @@ On workspaces where scheduled scripts are turned on, admins can have the Context
 
 ### Admin Feature: Run As User
 
-Admins can schedule reports to run as another user—useful for delivering reports with that user's data permissions.
+On an app schedule, admins can click **change** next to **Runs as** to run it as another user. The report then uses that user's data permissions.

@@ -4,7 +4,7 @@ description: Train Dot on your data model, semantic layer, documentation, ...
 
 # Model
 
-Every good analysis is not just based on writing SQL, but on understanding how your business relates to the data you capture. The Model/Training space is for the data team to configure:
+Every good analysis is not just based on writing SQL, but on understanding how your business relates to the data you capture. The Model page is where the data team configures:
 
 * Which data should Dot have access to?
 * What does each table, column and row represent?
@@ -19,7 +19,7 @@ Every good analysis is not just based on writing SQL, but on understanding how y
 ## Select Data 
 
 **Datasource**\
-Click on all the tables or explores that Dot will search through.
+In the **Data Sources** list, turn on the **Active** switch for each table or explore Dot should use.
 
 <figure><img src="../../../.gitbook/assets/grafik (14).png" alt="" width="257"><figcaption></figcaption></figure>
 
@@ -27,13 +27,13 @@ Click on all the tables or explores that Dot will search through.
 
 **Fields**
 
-Select all fields in a datasource that Dot should know about.
+Click a table to open it, then turn on the fields Dot should know about. The switch at the top turns all fields on or off.
 
 <figure><img src="../../../.gitbook/assets/grafik (12).png" alt=""><figcaption></figcaption></figure>
 
 ## **Describe Data**
 
-You can click suggest to automatically generate documentation and fetch sample values. Make sure to save your changes.
+When you turn a table on, Dot writes descriptions and fetches sample values for it. To refresh them, open the table and click **Scan**. Scan saves its results itself. Click **Save** after your own edits.
 
 
 
@@ -44,7 +44,7 @@ Joining data across different tables is really powerful because it allows us to 
 
 To ensure Dot avoids join fan-outs or the chasm trap, you can predefine relationships. 
 
-For each table, you would specify the foreign key references. 
+Add a relationship with **Table**, **Key(s)**, **Type**, **Other Table** and **Other Key(s)**. The type is **Foreign Key** for a plain join, or **Shared Dimension** for tables with a many-to-many relationship, which Dot combines by aggregating on the shared dimension instead of joining.
 
 Note: 
 
@@ -58,11 +58,9 @@ Note:
 Given the data model above, you want to define 2 Relationships:
 
 * For Orders
-  * Foreign Key: `user_id`
-  * Referenced Table: `Users`
-  * Referenced Keys: `id`
+  * Table `Orders`, Key(s) `user_id`, Type Foreign Key
+  * Other Table `Users`, Other Key(s) `id`
 * For OrderItems
-  * Foreign Key: `order_id`
-  * Referenced Table: `Orders`
-  * Referenced Keys: `id`
+  * Table `OrderItems`, Key(s) `order_id`, Type Foreign Key
+  * Other Table `Orders`, Other Key(s) `id`
 
