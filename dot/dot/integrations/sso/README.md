@@ -1,20 +1,20 @@
 ---
-description: No more forgotten passwords
+description: Let your team sign in with their work account
 ---
 
 # Single Sign On
 
-Let your team sign in to Dot with the account they already use at work. Dot works with [Okta](okta.md), [Azure Active Directory](azure-active-directory.md), [Google](google.md), and any provider that speaks [OpenID Connect](oidc.md). Each page walks through the setup for that provider.
+Let your team sign in to Dot with the account they already use at work. Dot works with [Okta](okta.md), [Microsoft Entra ID (Azure AD)](azure-active-directory.md), [Google](google.md), and any provider that speaks [OpenID Connect](oidc.md). As an admin, you set them up under **Settings → Connections → Authentication**. Each page walks through the setup for that provider.
 
-Setting up a provider adds a way to sign in. It does not take the old ones away, so your users can still sign in with a password or an email link until you turn that off.
+Setting up a provider adds a way to sign in. It does not take the old ones away, so your users can still sign in with an email link or code (and older accounts with their password) until you turn that off.
 
 ## Enforce Single Sign-On
 
 Once your provider works, you can make it the only way into your workspace.
 
 1. Finish the setup for at least one provider and save it. The setting stays hidden until a provider is active.
-2. Go to **Settings → Advanced Settings → Access & Authentication**.
-3. Turn on **Enforce Single Sign-On**.
+2. Go to **Settings → Advanced → Access & authentication**.
+3. Turn on **Enforce single sign-on**.
 
 Dot then refuses four things for everyone in the workspace:
 

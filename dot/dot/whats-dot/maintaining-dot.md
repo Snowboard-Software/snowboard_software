@@ -27,7 +27,7 @@ Be careful what you feed Dot, too. An exported Confluence space is human-readabl
 ## Write notes the way an agent reads them
 
 - **One topic per note.** Atomic notes are easier to update, easier to retrieve, and cheaper to load.
-- **Split anything oversized.** A very large note — past roughly 50,000 characters — gets pulled in whole when only a paragraph was needed. Break it up and only the relevant piece loads.
+- **Split anything oversized.** A very large note gets pulled in whole when only a paragraph was needed. Break it up and only the relevant piece loads.
 - **Organize so ownership is obvious.** While it is small, group by type: organization information, behaviour and formatting rules, metrics glossary. Once no single person can own all of it, split by team or domain first — marketing, finance, supply — and group by type inside each. You want to be able to say "this team owns this folder", and that gets hard when the structure cuts across teams.
 - **Say what is out of scope — and where to go instead.** A note that politely declines off-topic questions and names the right tool ("for technical documentation, use X") beats a bare refusal: people learn the boundary instead of repeatedly hitting it. You will not anticipate everything up front, and notes take effect within seconds, so iterate.
 
@@ -78,7 +78,7 @@ When an answer is wrong, capture the correct query. A wrong answer plus its grou
 
 ## Prune with the numbers Dot already gives you
 
-Open **Full logs → Lineage** on an answer and you can see which notes were actually used, and which were merely loaded into context.
+Open **Full logs → Lineage** on an answer and you can see which notes were actually used, and which were merely loaded into context. For totals across all answers, sort the Notes list on the Model page by **Usage**: each note shows how often it was used and how often it was in context over the last 90 days.
 
 - Loaded often **and** used often: valuable. Keep it accurate.
 - Loaded often but rarely used: it is charging you on nearly every question. Retire it.
@@ -95,8 +95,8 @@ Never change production directly. Create an [environment](environments.md), make
 {% hint style="warning" %}
 Two things that surprise people:
 
-* **Settings are workspace-global, not per environment.** Changing a setting while inside a dev environment takes effect in production immediately.
-* **Reconnecting a data source and syncing erases the context Dot learned on it.** Reconnect only when you mean to.
+* **Settings belong to the whole workspace, not to one environment.** Settings only open in production, and a change there applies everywhere at once.
+* **Removing a connection keeps your table setup unless you choose to delete it.** Dot archives active tables with their descriptions, and reconnecting restores them. If you tick **Also delete table setup**, reconnecting does not bring it back.
 {% endhint %}
 
 Everything is [version controlled](version-control/README.md), so a change that makes things worse is one revert away.
@@ -109,7 +109,7 @@ Everything is [version controlled](version-control/README.md), so a change that 
 
 More usage costs more, and that is fine — it means people are getting answers. What you want is for the spend to land on work worth doing, and a good part of that is configuration.
 
-- Default to the economical energy mode and escalate deliberately. Most questions do not need the frontier.
+- Set the default energy mode to **Economy** and move up only when a question needs it. Most questions do not need the frontier.
 - Set per-user credit limits. Constraints are useful: they push people to spend their budget on what actually matters to them.
 - Usage follows a power law — a handful of people account for most of the spend. Talk to them rather than emailing everyone.
 
@@ -123,7 +123,7 @@ More usage costs more, and that is fine — it means people are getting answers.
 
 | Role | Owns |
 | --- | --- |
-| Admin | Connections, [permissions](permissions.md), and merging proposals — modelers can review them too, if you let them |
+| Admin | Connections, [permissions](permissions.md), and merging proposals. Modelers can review proposals too, unless you turn that off |
 | Modeler | Notes, the data model, metric definitions, playbooks, canonical sources |
 | User | Feedback on answers, and saying "remember this" when Dot gets it wrong |
 

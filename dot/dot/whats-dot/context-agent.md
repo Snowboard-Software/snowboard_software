@@ -10,27 +10,23 @@ Root is an AI agent that helps you build, maintain, and evolve your organization
 
 **Why this matters**: Building a comprehensive knowledge base manually takes months. Root accelerates this by extracting business logic from your existing systems and learning from how your team actually uses data.
 
-Root also learns on its own. When Dot spots something worth remembering during a conversation, like a corrected metric, a renamed table, or a missing definition, it sends a proposal to Root. Someone reviews it and merges it with one click if it looks right. That's an admin by default, and you can let modelers review proposals too. Dot gets smarter every day, and people stay in control.
+Root also learns on its own. When Dot spots something worth remembering during a conversation, like a corrected metric, a renamed table, or a missing definition, it sends a proposal to Root. Someone reviews it and merges it with one click if it looks right. Admins and modelers can review proposals by default. To keep reviews with admins only, turn off **Can review Root's proposals** and **Unrestricted chat access for modelers** under **Settings → Advanced → Modeler permissions**. Dot gets smarter every day, and people stay in control.
 
 ---
 
 ## Workflow
 
-1. **Open Context Agent** from the sidebar
+1. **Open Model** in the sidebar. The Context Agent panel opens on the right. If you closed it, click **Context Agent** at the bottom right or press `C`. Admins and modelers can use Root.
 2. **Describe what you need** in natural language—Root understands complex requests
-3. **Approve tool use** when Root needs to query data or make changes
-
-<figure><img src="../../.gitbook/assets/context-agent-tool-approval.png" alt=""><figcaption><p>Review and approve changes before they're applied</p></figcaption></figure>
-
-4. **Review the diff** to see exactly what changed
+3. **Review the diff** to see exactly what changed
 
 <figure><img src="../../.gitbook/assets/context-agent-review-changes.png" alt=""><figcaption><p>Click Review Changes to see pending modifications</p></figcaption></figure>
 
-5. **Merge to production** when satisfied—or discard and try again
+4. **Merge to production** when satisfied, or discard and try again
 
 <figure><img src="../../.gitbook/assets/context-agent-diff-view.png" alt=""><figcaption><p>Review the diff and merge when ready</p></figcaption></figure>
 
-All changes happen in an isolated sandbox. Nothing goes live until you explicitly merge.
+All changes happen in an environment. Nothing goes live until you merge, or until you ask Root to merge for you.
 
 ---
 
@@ -158,9 +154,9 @@ Root will:
 Remember that our fiscal year starts in April, not January.
 ```
 
-Dot will propose a knowledge base update. A reviewer sees the proposal, checks what changed, and merges or rejects it. That's an admin, or a modeler you've given the review permission to.
+Dot will propose a knowledge base update. A reviewer sees the proposal, checks what changed, and merges or rejects it. That's an admin or a modeler, unless you limit reviews to admins.
 
-The people closest to the data are the ones who catch mistakes first. This lets them fix things on the spot, with an admin verifying before it goes live.
+The people closest to the data are the ones who catch mistakes first. This lets them fix things on the spot, with a reviewer checking it before it goes live.
 
 ---
 
@@ -168,7 +164,7 @@ The people closest to the data are the ones who catch mistakes first. This lets 
 
 **Problem**: A user had a bad experience — wrong numbers, a confusing chart, or a query that missed the point. You want to know why.
 
-**Solution**: Open the chat from your history and ask Root to look into it. Root reads everything Dot did during that conversation, which tables it picked, which SQL it wrote, and where it went wrong, and explains the root cause.
+**Solution**: Copy the chat's link from History, open the Context Agent on the Model page, paste the link and ask Root to look into it. Root reads everything Dot did during that conversation, which tables it picked, which SQL it wrote, and where it went wrong, and explains the root cause.
 
 ```
 Look into this chat and make sure this mistake doesn't happen again.
@@ -209,8 +205,8 @@ Dot improves its knowledge base continuously, but nothing changes without a revi
 
 1. **Dot spots something** — during a conversation Dot notices a mismatch, or someone says "remember this"
 2. **A proposal appears** — proposals collect in the Proposals inbox, each with a clear diff of what would change
-3. **A reviewer checks it** — an admin, or a modeler with the review permission, opens the proposal and sees exactly what's being added or corrected, and why
-4. **Merge or reject** — one click to approve, or reject if it's not right
+3. **A reviewer checks it**: an admin or modeler opens the proposal under **Model → Proposals** and sees exactly what is being added or corrected, and why
+4. **Merge or reject**: merge it and confirm, or click **Reject** if it is not right
 5. **Dot is smarter** — the improvement is live right away for everyone
 
 Dot suggests. People decide.
@@ -219,7 +215,7 @@ Dot suggests. People decide.
 
 ## How It Works
 
-1. **Start a session** from the sidebar (Context Agent)
+1. **Start a session** on the Model page: open the Context Agent panel and click **New Session**. Earlier sessions are listed under **Context Agent History** in the sidebar.
 2. **Ask Root** what you need—it understands natural language
 3. **Review changes** before they go live (git-based versioning)
 4. **Merge to production** when you're satisfied
