@@ -57,7 +57,7 @@ Open the schedule modal on any scheduled message, or a tab on an app, to:
 
 A dot on a tab marks unsaved changes. If you switch tabs with unsaved changes, Dot asks before it discards them. A paused tab says why. Click **Resume** to turn it back on. A schedule paused in git has to be resumed in git.
 
-If a Fresh analysis run could not produce its report (for example because a column is turned off), run history shows it as Failed and the owner gets an email with the reason. Three failures in a row pause the schedule. Recipients still receive the message.
+If a Fresh analysis run could not produce its report (for example because a column is turned off), run history shows it as Failed and the owner gets an email with the reason. Three failures in a row pause the schedule. Whatever the run sent in place of the report still reaches recipients. If it had nothing to send, nothing goes out.
 
 ### Only Send When...
 

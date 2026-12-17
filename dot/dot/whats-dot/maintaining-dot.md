@@ -59,9 +59,9 @@ A good ritual: collect five to ten conversations where Dot got it wrong and root
 You do not have to hunt for the bad answers. After every response, in the background, Dot reviews the whole conversation and labels it. Admins see the verdict on the **History** page, in the **Review** column:
 
 - **Issue**: something went wrong: a complaint, a query error, the user repeating themselves, an empty result where data was expected, or Dot describing what it would do without ever delivering findings. One late failure marks the whole conversation, deliberately.
-- **Unanswered**: Dot asked a clarifying question and nobody came back. The easiest signal to overlook and often the most telling: the question was too ambiguous to answer, or the person gave up.
-- **Success**: the user said it was what they needed, or the conversation completed without complaint.
-- **Assumptions**: an answer rested on something Dot had to assume that could change the number. The answer itself shows **Assumption made**, and clicking it shows what was assumed.
+- **Unanswered**: Dot asked a clarifying question and nobody came back. The easiest signal to overlook and often the most telling: the question was too ambiguous to answer, or the person gave up. These show a grey check in the column. Pick **Unanswered** in the **Review** filter to list them.
+- **Success**: the user said the answer was what they needed. Conversations that simply ended without a complaint show a grey check instead.
+- **Assumptions**: an answer rested on something Dot had to assume that could change the number. The answer itself shows an **Assumptions** pill. Click it to see what was assumed.
 
 Hover the Review cell to see the one-line reason and the assumptions, and use the **Review** filter to work through **Issue**, **Assumptions** and **Unanswered**. If you want this in your own reporting, the admin usage export carries each conversation's score and reason.
 
