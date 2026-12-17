@@ -2,6 +2,12 @@
 
 * [README](README.md)
 * [Getting Started](dot/whats-dot/getting-started.md)
+  * [1. Create your account](dot/whats-dot/getting-started/create-your-account.md)
+  * [2. Connect your data](dot/whats-dot/getting-started/connect-your-data.md)
+  * [3. Teach Dot your business](dot/whats-dot/getting-started/teach-dot-your-business.md)
+  * [4. Ask your first questions](dot/whats-dot/getting-started/ask-your-first-questions.md)
+  * [5. Check the answers](dot/whats-dot/getting-started/check-the-answers.md)
+  * [6. Bring in your team](dot/whats-dot/getting-started/bring-in-your-team.md)
 
 ## Using Dot
 

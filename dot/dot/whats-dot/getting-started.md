@@ -1,56 +1,38 @@
 ---
-description: Get answers from your data in under 10 minutes.
+description: Set up Dot step by step, from your first sign-in to your whole team asking questions.
 ---
 
 # Getting Started
 
+<figure><img src="../../.gitbook/assets/getting-started-hero.jpg" alt="A small team around a table with charts, lit by a glowing dot"><figcaption></figcaption></figure>
+
+This guide walks you through setting up Dot, one step at a time. You need no code and no prior setup. Follow the steps in order, or jump to the one you need.
+
 Not using Dot yet? [Sign up for free.](https://app.getdot.ai/register)
 
----
+## The steps
 
-## 1. Connect Your Data
+| Step | What you do | Time |
+|---|---|---|
+| [1. Create your account](getting-started/create-your-account.md) | Sign in with your work email and look around. | 2 minutes |
+| [2. Connect your data](getting-started/connect-your-data.md) | Connect your database. Dot picks the tables to start with. | 10 minutes |
+| [3. Teach Dot your business](getting-started/teach-dot-your-business.md) | Tell Dot how your company defines its key numbers. | 10 minutes |
+| [4. Ask your first questions](getting-started/ask-your-first-questions.md) | Ask in plain English and read the answer. | 5 minutes |
+| [5. Check the answers](getting-started/check-the-answers.md) | Test Dot on questions you already know the answers to. | 10 minutes |
+| [6. Bring in your team](getting-started/bring-in-your-team.md) | Invite colleagues, add Dot to Slack or Teams, schedule a report. | 10 minutes |
 
-Go to **Settings → Connections** and add your data warehouse, semantic layer, or BI tool.
+## What you need
 
-No code required—just permissions.
+* A work email address. Personal addresses such as Gmail are not accepted.
+* For step 2, the connection details of your database and a user that can read it. If you have no database at hand, a CSV or Excel file works too.
 
-<figure><img src="../../.gitbook/assets/connections-page.png" alt="Connect databases like Snowflake, BigQuery, Postgres, or semantic layers like dbt, Looker, and Power BI"><figcaption></figcaption></figure>
+## The two steps that matter most
 
-[See all integrations →](../integrations/databases/README.md)
+Teams that get the most out of Dot do two things in their first week:
 
----
+* **They connect their own data.** The sample data shows how Dot works, but only your own data shows what Dot can do for you. Do step 2 first, even before you explore.
+* **They bring in colleagues.** Dot gets used once three to five people ask it questions, in Dot or in Slack or Teams. Do step 6 in your first week, not after a month.
 
-## 2. Describe What You Need
-
-Open the **Context Agent** and tell it what you're trying to accomplish. It will interview you, explore your data, and set things up.
-
-<figure><img src="../../.gitbook/assets/context-agent-interview.png" alt="Context Agent interviewing a user about their product analytics use case"><figcaption></figcaption></figure>
-
-You don't need to configure everything upfront—start with one use case and expand from there.
-
-[Learn more about the Context Agent →](context-agent.md)
-
----
-
-## 3. Start Asking Questions
-
-Ask in plain English. Dot queries your data, visualizes results, and explains what it found.
-
-You can ask questions directly in Dot, or connect Slack or Microsoft Teams so your whole team can get answers where they already work.
-
-<figure><img src="../../.gitbook/assets/slack-chat.png" alt="Team members asking Dot questions in Slack and getting answers with charts"><figcaption></figcaption></figure>
-
-[Set up Slack & Teams →](../integrations/slack-and-teams/)
-
----
-
-## What's Next
-
-**Fine-tune how Dot understands my data**\
-[Model →](model/)
-
-**Control who can access what**\
-[Permissions →](permissions.md)
-
-**Schedule recurring reports**\
-[Scheduling →](scheduling.md)
+{% hint style="info" %}
+The screenshots in this guide come from a demo company, Pinecrest Outdoor, an outdoor gear shop with orders, customers and marketing spend. Your screens show your own company and data.
+{% endhint %}
