@@ -48,9 +48,8 @@ Latest numbers and Brief need queries that can run again. If a message can't be 
 
 Open the schedule modal on any scheduled message to:
 - Edit frequency or recipients
+- View run history (past deliveries and costs)
 - Delete the schedule
-
-To see past deliveries and their costs, open **Schedules** in the sidebar and go to **Run history**. The sidebar shows **Schedules** once you have at least one.
 
 ### Only Send When...
 
